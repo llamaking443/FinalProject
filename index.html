@@ -1,30 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--Every page needs a header with your site title and a tag line, 
-	a navigation menu, two columns (a <section> and an <aside>), 
-	and a footer.-->
+
 <head>
 	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Home</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="shortcut icon" href="images/favicon.ico">
 	<link rel="stylesheet" href="styles/main.css">
 </head>
+
 <body>
 	<header>
-		<nav>
-			<ul>
-				<li>Does this work?</li>
+		<div class="veryTop">
+			<a href="index.html"><img src="images/Placeholder.png" alt="Website Logo"></a>
+			<span><h2>The totally real website for the Llama Kingdom</h2></span>
+		</div>
+		
+		<nav class="navbar">
+			<input type="checkbox" id="checkbox-toggle" />
+			<label for="checkbox-toggle" class="menu-btn"></label>
+			<ul class="menu">
+				<li><a href="index.html" class="current">Home</a></li>
+				<li><a href="coronation.html">Coronation Speech</a></li>
+				<li><a href="history.html">Brief History</a></li>
+				<li><a href="economics.html">Economics</a></li>
+				<li><a href="about.html">About Us</a></li>
+				<li><a href="contact.html">Contact</a></li>
 			</ul>
 		</nav>
 	</header>
-	<main> 
+	
+	<main class="homepage">
 		<section>
+			<div>
+				<p>A Website Made To Deliver All The Glorious History And Actions Of Our Llama Nation</p>
+			</div>
+			<div>
+				<figure>
+					<a href="about.html">
+						<figcaption><h3>Learn more about our Ruler</h3></figcaption>
+						<img src="images/Placeholder.png" alt = "Image of our Glorious Ruler">
+					</a>
+					<figcaption>The CDXLIII Llama King</figcaption>
+				</figure>
+			</div>
+			<div>
+				<figure>
+					<a href="history.html">
+						<img src="images/Placeholder.png" alt="The Llama Nation Flag">
+						<figcaption><h3>Learn more about our history </h3></figcaption>
+					</a>
+					
+				</figure>	
+			</div>
+			
 		</section>
-		<aside>
+		<aside class="slideshow">
+			<h2>Explore National Interests</h2>
+			<ul>
+				<li><figure><a href="coronation.html">
+							<img src="images/Placeholder.png" alt="Coronation Speech">
+							<figcaption>Coronation Speech</figcaption>
+				</a></figure></li>
+				<li><figure><a href="history.html">
+							<img src="images/Placeholder.png" alt="Brief History">
+							<figcaption>A Brief History</figcaption>
+				</a></figure></li>
+				<li><figure><a href="economics.html">
+							<img src="images/Placeholder.png" alt="Economics">
+							<figcaption>Economics</figcaption>
+				</a></figure></li>
+				<li><figure><a href="contact.html">
+							<img src="images/Placeholder.png" alt="Contact Us">
+							<figcaption>Contact</figcaption>
+				</a></figure></li>		
+				<li><figure><a href="coronation.html">
+							<img src="images/Placeholder.png" alt="Coronation Speech">
+							<figcaption>Coronation Speech</figcaption>
+				</a></figure></li>					
+			</ul>
+			<h3>Here you'll find only the most relevant information pertaining to our Glorious Kingdom</h3>
+			
 		</aside>
 	</main>
 	<footer>
-	</footer>						
+		<p>Created by the totally real llama government</p>
+	</footer>
 </body>
 </html>

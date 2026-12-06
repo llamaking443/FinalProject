@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+		<div class="veryTop">
+			<a href="index.html"><img src="images/Placeholder.png" alt="Website Logo"></a>
+			<span><h2>The totally real website for the Llama Kingdom</h2></span>
+		</div>
+		<nav class="navbar">
+			<input type="checkbox" id="checkbox-toggle" />
+			<label for="checkbox-toggle" class="menu-btn"></label>
+			<ul class="menu">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="coronation.html">Coronation Speech</a></li>
+				<li><a href="history.html">Brief History</a></li>
+				<li><a href="economics.html">Economics</a></li>
+				<li><a href="about.html">About Us</a></li>
+				<li><a href="contact.html" class="current">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	
+    <main>
+		<section class="form">
+			<h1>Form Submission</h1>
+			<h2>If you have a request, please fill out the form</h2>
+			<div>
+				<form action="#" method="post" autocomplete="off">
+					<fieldset>
+						<legend>Contact Information</legend>
+						<div>
+							<label for="email"><u>E</u>mail Address:</label>
+							<input type="email" id="email" name="email" accesskey="E" autofocus="" required="">
+						</div>
+						<div>
+							<label for="firstname"><u>F</u>irst Name:</label>
+							<input type="text" id="firstname" name="firstname" accesskey="F" required="">
+						</div>
+						<div>
+							<label for="lastname"><u>L</u>ast Name:</label>
+							<input type="text" id="lastname" name="lastname" accesskey="L" required="">
+						</div>
+						<div>
+							<label for="address"><u>A</u>ddress:</label>
+							<input type="text" id="address" name="address" accesskey="A" required="">
+						</div>
+					</fieldset>
+					<fieldset>
+						<legend>Reason for Contacting</legend>
+						<div>
+							<label for="dropdown">Select your reason for filling this form</label>
+							<select id="dropdown" name="dropdown">
+								<option value="blank"></option>
+								<option value="emmigrating">Emmigrate to Llama Kingdom</option>
+								<option value="taxes">Admit to Tax Evasion</option>
+								<option value="surrender">Surrender your nation to us</option>
+							</select>
+						</div>
+						<div>
+							<label for="comments">Additional Comments: </label>
+							<textarea id="comments" placeholder="Add any additional comments here"></textarea>
+						</div>
+					</fieldset>
+					<div>
+						<button type="submit">Submit</button>
+						<button type="reset">Reset</button>
+					</div>
+				</form>
+			</div>
+			<div>
+				<h2>We may or may not get back to you</h2>
+			</div>
+		</section>
+		<aside class="form">
+			<h2>If you are a nation or ambassador willing to recognize us, feel free to directly contact us at</h2>
+			<div>
+				<ul>
+					<li>
+						Phone Number: <a href="tel:555-555-5555">555-555-5555</a>
+					</li>
+					<li>
+						Email: <a href="mailto:llama@lammamail.gov">llama@llamamail.gov</a>
+					</li>
+				</ul>
+			</div>
+		</aside>
+    </main>
+    <footer>
+		<p>Created by the totally real llama government</p>
+	</footer>
+    
+</body>
+</html>
