@@ -85,7 +85,7 @@ main{
 					list-style-type: none;
 					width: 500%;
 					position: relative;
-					animation: slideshow 15s infinite normal;
+					animation: slideshow 10s infinite normal;
 					& li{
 						width:20%;
 					}
@@ -115,21 +115,28 @@ h2{
 img{
 	border: 1px solid black;
 	margin: 1em;
-}
-
-article{
-	width: 80%;
-	margin: auto;
-	padding-bottom: 5em;
-	font-size: 125%;
-	& img{
-		float: left;
-		margin: .25em 1em 1em 0;
-		width: min(100%, 128px);
+	&.kingImage{
+		transform: scaleX(-1);
 	}
 }
 
+article{
+	width: 60%;
+	margin: auto;
+	padding-bottom: 5em;
+	align-self: center;
+	& img{
+		float: right;
+	}
+	clear: right;
+}
+
 div{
+	&.a1{
+		& img{
+			width: 256px;
+		}
+	}
 	&.a2{
 		background-color: var(--cream-llama);
 	}
@@ -214,15 +221,15 @@ tfoot th{
 @keyframes slideshow { 
 	0%{left:  0%;}
 	10% {left:0%;}
-	20% {left: -100%;} 
+	20% {left: 0%;} 
 	30% {left: -100%;} 
-	40% {left: -200%;} 
-	50% {left: -200%;} 
-	60% {left: -200%;} 
-	70% {left: -300%;} 
-	80% {left: -300%;} 
-	90% {left: -300%;} 
-	100% {left: -400%;}
+	40% {left: -100%;} 
+	50% {left: -100%;} 
+	60% {left: -100%;} 
+	70% {left: -200%;} 
+	80% {left: -200%;} 
+	90% {left: -200%;} 
+	100% {left: -300%;}
 }
 
 
